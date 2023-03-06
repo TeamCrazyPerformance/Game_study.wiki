@@ -1,4 +1,1 @@
-Welcome to the Game_study wiki!
-
-***
-* [2023]
+* [2023](https://github.com/TeamCrazyPerformance/Game_study/wiki/2023-Game-Study)
