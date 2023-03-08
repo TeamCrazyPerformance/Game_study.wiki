@@ -13,5 +13,10 @@
 - 이상욱: GUI 인스펙터 내용
 - 김정완
 
+***
+## 프로젝트
+* 유니티 메서드에 대한 논의
+
+***
 ## Unity 공식
 - [Unity Square](https://unitysquare.co.kr/growwith/unitylearn?utm_source=naver-community&utm_medium=social&utm_campaign=education_korea_generalpromo_2022-09-01_banner-unity-learn-official-open)
