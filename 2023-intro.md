@@ -30,3 +30,4 @@
 ## 참가자
 * [seong0929](https://github.com/seong0929)
 * [KimDa99](https://github.com/KimDa99)
+* [az0t0](https://github.com/az0t0)
