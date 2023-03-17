@@ -6,6 +6,7 @@
 - SetParent은 직접 부모를 set함
 
 ## 예시
+* ![image](https://user-images.githubusercontent.com/50050003/225923342-74f6d215-b1b9-4748-9d71-132d9e6a69a0.png)
 * Durid 프리팹
 * ![image](https://user-images.githubusercontent.com/50050003/225920639-d4a3c9b0-e402-431e-9267-b4ca2e66c144.png)
 * 무기 프리팹
