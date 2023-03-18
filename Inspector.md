@@ -17,7 +17,10 @@ Inspector에 뜨는 Component는 게임 오브젝트마다 상이하다. 위에 
 
 Inspector 창을 맨 밑으로 스크롤하여 Add Component를 눌러 Component를 추가할 수 있다. 스크립트의 경우 검색창에서 스크립트 명을 직접 입력해 검색할 수 있다.
 
-# Script와 Inspector
+# UI
+ㅁㄴㅇㄹ
+
+# Script
 ## public 변수
 ![image](https://user-images.githubusercontent.com/113516890/226101678-687a868c-2c38-4f78-93cf-71c8c658d348.png)
 ![image](https://user-images.githubusercontent.com/113516890/226101953-5604892c-9238-40d3-862b-d2e1af7edca6.png)
