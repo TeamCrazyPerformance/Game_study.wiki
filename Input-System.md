@@ -25,3 +25,10 @@ public class Move : MonoBehavior
 }
 </code>
 </pre>
+
+### Input Manager
+- Scheme 만 변경해주면 플랫폼에 따른 코드를 쉽게 작성할 수 있습니다.
+![image](https://user-images.githubusercontent.com/62633602/226954503-ed02d47a-8554-4b5d-89ec-d9c3aed2e4e0.png)
+
+## 적용법
+
