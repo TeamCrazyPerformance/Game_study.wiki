@@ -31,4 +31,12 @@ public class Move : MonoBehavior
 ![image](https://user-images.githubusercontent.com/62633602/226954503-ed02d47a-8554-4b5d-89ec-d9c3aed2e4e0.png)
 
 ## 적용법
+1. Unity에서 Window -> Package Manager를 클릭합니다.
+2. Packages:In Project 를 Packages:Unity Registry 로 변경, Input System을 검색합니다.
+3. Install 버튼을 누른 후 프로젝트를 재시작합니다.
+4. Edit -> Project Setting -> Player -> Active Input Handling 를 찾습니다.
+5. Input System Package(New)을 선택합니다. Input Manager도 쓰고 싶다면 Both를 선택합니다.
+
+## 사용법
+- 추후 서술 예정 
 
