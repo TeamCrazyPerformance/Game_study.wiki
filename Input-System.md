@@ -34,7 +34,8 @@ public class Move : MonoBehavior
 3. Install 버튼을 누른 후 프로젝트를 재시작합니다.
 4. Edit -> Project Setting -> Player -> Active Input Handling 를 찾습니다.
 5. Input System Package(New)을 선택합니다. Input Manager도 쓰고 싶다면 Both를 선택합니다.
+- 이후 Project -> Create 에서 Input Action Asset를 생성하여 Input System을 사용할 수 있습니다.
 
-## 사용법
-- 추후 서술 예정 
+## 기능 및 요소
+- 
 
