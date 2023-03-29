@@ -4,6 +4,20 @@
 - ![image](https://user-images.githubusercontent.com/50050003/228509899-938ee467-74be-46d8-a4a0-df651ec4e7b4.png)
 
 ## 원격에 올리기
+- 소스트리로 예시를 보여주지만 하는 방법은 gitbash와 Gitdesktop과 동일함
+  1. 깃 주소 가져오기
+   -![image](https://user-images.githubusercontent.com/50050003/228515280-4c865f3a-9e94-476e-a446-385f7e401f46.png)
+  2. clone만들기 및 폴더 지정
+   -![image](https://user-images.githubusercontent.com/50050003/228516044-19a18f07-1c3c-4b06-b155-d4052fd0099a.png)
+  3. 원격에 올릴 unity 키고 Assets에 우클릭 Show in Explorer 클릭 후 나온 파일들을 복사
+   - ![image](https://user-images.githubusercontent.com/50050003/228518420-6f157aa7-570e-4d4d-8098-a7875c1a652c.png)
+  4. clone 폴더에 붙여 놓기 후 commit, push
+  - ![image](https://user-images.githubusercontent.com/50050003/228518855-7c8cc079-f74b-4d99-ab9f-f95793246bd9.png)
+  - ![image](https://user-images.githubusercontent.com/50050003/228519616-4ce7700d-a10b-449e-b689-b69a86f5fc31.png)
+  - ![image](https://user-images.githubusercontent.com/50050003/228520124-f8527c71-9db0-4e43-b414-4c1cab9d4669.png)
+  5. unity hub의 Open > Add project from disk로 clone한 프로젝트 열기
+    - ![image](https://user-images.githubusercontent.com/50050003/228517624-21f13e43-77f5-4bf4-88e7-2d8e804e64d1.png)
+- 초기 작업 후 모바일이나 컴퓨터 등 운영체제에 맞는 환경 설정 추후에
 
 ## gitignore
 - Unity에서 필수로 필요한 폴더는 Assets, Packages, ProjectSettings 3개
