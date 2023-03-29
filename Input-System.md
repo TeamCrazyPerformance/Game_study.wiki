@@ -58,7 +58,7 @@ public class Move : MonoBehavior
 #### Message
 - On+(Action의 이름) 형태로 함수이름을 작성합니다.
 - InputValue를 매개변수로 갖는 함수를 사용합니다.
-##### 예시
+##### Example
 <pre>
 <code>
 using System.Collections;
@@ -94,7 +94,7 @@ public class Move_sendM : MonoBehaviour
 - 함수의 이름을 마음대로 결정할 수 있습니다.
 - CallbackContext를 통해 입력을 받아옵니다.
 - 이후 설정에서 오브젝트를 Event에 추가한 후, 작동시킬 함수를 설정해야합니다.
-##### 예시
+##### Example
 <pre>
 <code>
 using System.Collections;
