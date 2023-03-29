@@ -15,5 +15,4 @@ TCP 게임 스터디 문서입니다.
 * [이상욱](https://github.com/az0t0)
 
 ***
-마크 다운 사용 방법입니다.
 ### [깃 마크 다운](https://github.com/jinkyukim-me/markdown_ko)
