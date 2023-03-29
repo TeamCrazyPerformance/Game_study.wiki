@@ -6,3 +6,5 @@
 - [5. 유니티 실습_1.pptx](https://github.com/TeamCrazyPerformance/Game_study/files/11099127/5._1.pptx)
 - [6. 유니티 실습_2.pptx](https://github.com/TeamCrazyPerformance/Game_study/files/11099128/6._2.pptx)
 - [7. 게임 기획 및 만들기.pptx](https://github.com/TeamCrazyPerformance/Game_study/files/11099129/7.pptx)
+***
+- [실습 자료.zip](https://github.com/TeamCrazyPerformance/Game_study/files/11099159/default.zip)
