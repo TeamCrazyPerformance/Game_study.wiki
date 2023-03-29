@@ -1,0 +1,2 @@
+리포지토리
+gitignore
