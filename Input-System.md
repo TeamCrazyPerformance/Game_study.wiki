@@ -111,14 +111,13 @@ public class Move_Event : MonoBehaviour
         rigid = GetComponent<Rigidbody>();
     }
 
-    public void OnMove(InputAction.CallbackContext context)
+    public void OnMove(InputAction.CallbackContext context) // 값을 입력받는 함수
     {
         Vector2 vec = context.ReadValue<Vector2>();
         if (vec != null)
             MoveDir = new Vector3(vec.x, vec.y, 0f);
     }
 
-    // Update is called once per frame
     void Update()
     {
         rigid.velocity = MoveDir;
