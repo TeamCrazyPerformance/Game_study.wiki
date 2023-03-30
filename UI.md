@@ -33,7 +33,7 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 
 ## Scrollbar
 ![image](https://user-images.githubusercontent.com/113516890/228739914-9cd19630-b683-40c2-8cce-35c2033bda4c.png)
-마우스 휠키를 굴리거나 스크롤바를 사용해서 화면을 이동시킬 수 있다. 상위 계층 Object를 만든 다음 Scroll Rect를 추가한 뒤, 다른 UI를 이 계층에 속하도록 하여 스크롤이 되도록 만들 수 있다.
+마우스 휠키를 굴리거나 스크롤바를 사용해서 화면을 이동시킬 수 있다. 상위 계층 Object를 만든 다음 Scroll Rect를 추가한 뒤, 다른 UI를 이 계층에 속하도록 하여 스크롤이 되도록 만들 수 있다. 혹은 후술할 Scroll View를 사용하여 손쉽게 스크롤 바에 연결된 UI를 만들 수도 있다.
 
 ### Inspector
 * Interactable: 체크를 하면 스크롤바가 외부 입력(마우스 스크롤, 클릭 후 끌어내리기, 키보드 방향키 등)과 상호 작용이 가능하다.
@@ -45,6 +45,29 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Value: 스크롤바의 초기 포지션 값으로, 범위는 0.0 ~ 1.0이다. 스크롤을 하면 이 값이 조절된다.
 * Size: 스크롤바 핸들의 상대적 크기로 범위는 0.0 ~ 1.0이다. 
 * Number Of Steps: 스크롤바가 허용하는 스크롤 포지션을 나타내는 정수 값이다. 이 값이 0이면 제한이 없이 부드럽게 이동이 가능하고 0을 초과할 경우 스크롤바가 존재할 수 있는 칸이 나뉘게 된다.
+
+## Scroll View
+일반적으로 스크롤 사각 영역은 마스크와 함께 사용하여 스크롤 가능한 콘텐츠가 보이는 스크롤 뷰를 생성한다.
+
+## Scroll Rect Inspector
+* Content: 스크롤될 UI 요소의 트랜스폼을 선택할 수 있다.
+
+* Horizontal: 수평 스크롤링을 활성화한다.
+* Vertical: 수직 스크롤링을 활성화한다.
+* Movement Type: Unrestricted, Elastic이나 Clamped 옵션을 사용하면 콘텐츠가 스크롤 사각 영역 범위 내에서 머물게 됩니다. Elastic 모드를 사용하면 콘텐츠가 스크롤 사각 영역 가장자리에 닿으면 튕긴다.(오버스크롤 효과)
+* Elasticity: Elastic 모드에서 사용할 탄성 정도다. 높을 수록 더욱 통통 튕긴다.
+* Inertia: 이 관성 옵션이 체크되면 드래그 후 포인터를 떼더라도 콘텐츠가 계속 움직이게 된다. 이를 사용하지 않은 경우, 드래그해야만 콘텐츠가 움직이게 된다.
+* Deceleration Rate: 관성이 설정되면 감속률은 콘텐츠가 얼마나 빠르게 정지하는지 결정한다. 이 값이 0이면 스크롤 하지 않을 경우 바로 멈추고, 1이면 콘텐츠는 느려지지 않고 계속 움직이게 된다(등속 운동).
+* Scroll Sensitivity: 스크롤 휠과 트랙 패드 스크롤의 민감도
+* Viewport: Content의 부모인 Viewport Rect Transform을 선택할
+* Horizontal Scrollbar: 수평 스크롤바 요소에 대한 선택 참조입니다.
+* Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정합니다.
+* Spacing: 스크롤바와 뷰포트 간 공간입니다.
+Vertical Scrollbar | 수직 스크롤바 요소에 대한 선택 참조입니다.
+Visibility | 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정합니다.
+Spacing | 스크롤바와 뷰포트 간 공간입니다.
+
+
 
 ## Dropdown
 ![image](https://user-images.githubusercontent.com/113516890/228748647-7b221944-11c4-4e30-8fb7-3daa82b68256.png)
