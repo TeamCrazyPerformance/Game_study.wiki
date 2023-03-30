@@ -64,6 +64,7 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정한다.
 * Spacing: 스크롤바와 뷰포트 간 공간을 조절하는 수치다.
 
+* On Value Changed: 스크롤 정도에 따라 호출할 UnityEvent 형식 스크립트를 지정 가능하다.
 
 ## Dropdown
 ![image](https://user-images.githubusercontent.com/113516890/228748647-7b221944-11c4-4e30-8fb7-3daa82b68256.png)
