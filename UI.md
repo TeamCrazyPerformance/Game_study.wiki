@@ -59,14 +59,10 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Inertia: 이 관성 옵션이 체크되면 드래그 후 포인터를 떼더라도 콘텐츠가 계속 움직이게 된다. 이를 사용하지 않은 경우, 드래그해야만 콘텐츠가 움직이게 된다.
 * Deceleration Rate: 관성이 설정되면 감속률은 콘텐츠가 얼마나 빠르게 정지하는지 결정한다. 이 값이 0이면 스크롤 하지 않을 경우 바로 멈추고, 1이면 콘텐츠는 느려지지 않고 계속 움직이게 된다(등속 운동).
 * Scroll Sensitivity: 스크롤 휠과 트랙 패드 스크롤의 민감도
-* Viewport: Content의 부모인 Viewport Rect Transform을 선택할
-* Horizontal Scrollbar: 수평 스크롤바 요소에 대한 선택 참조입니다.
-* Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정합니다.
-* Spacing: 스크롤바와 뷰포트 간 공간입니다.
-Vertical Scrollbar | 수직 스크롤바 요소에 대한 선택 참조입니다.
-Visibility | 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정합니다.
-Spacing | 스크롤바와 뷰포트 간 공간입니다.
-
+* Viewport: Content의 부모인 Viewport Rect Transform을 선택할 수 있다.
+* Horizontal/Vertical Scrollbar: Horizontal/Vertical를 체크한 경우 수평 스크롤바를 선택한다.
+* Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정한다.
+* Spacing: 스크롤바와 뷰포트 간 공간을 조절하는 수치다.
 
 
 ## Dropdown
