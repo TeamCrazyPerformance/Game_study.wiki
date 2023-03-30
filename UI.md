@@ -30,3 +30,18 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 ## Slider
 ![image](https://user-images.githubusercontent.com/113516890/227697551-311f07a6-455c-4961-ae33-91b5699f095d.png)
 슬라이더는 값에 따라 길이가 변하는 특성을 가지 Object로 볼륨, 등 수치로 된 값을 조절하거나 HP, 경험치 등을 표시하는데 유용하게 사용할 수 있다.
+
+## Scrollbar
+![image](https://user-images.githubusercontent.com/113516890/228739914-9cd19630-b683-40c2-8cce-35c2033bda4c.png)
+마우스 휠키를 굴리거나 스크롤바를 사용해서 화면을 이동시킬 수 있다. 상위 계층 Object를 만든 다음 Scroll Rect를 추가하여 스크롤이 되도록 만들 수 있다.
+
+### Inspector
+* Interactable: 체크를 하면 스크롤바가 외부 입력(마우스 스크롤, 클릭 후 끌어내리기, 키보드 방향키 등) 상호 작용이 가능하다.
+* Transition: 시각적으로 어떻게 반응하는지 색을 결정한다. 
+* Navigation: 컨트롤 순서를 결정한다. 커서의 위치, 혹은 클릭에 따라 스크롤이 될
+* Fill Rect: 컨트롤 배경 영역에 사용하는 그래픽 에셋을 지정할 수 있다.
+* Handle Rect: 컨트롤의 슬라이딩 핸들(움직이는 부분) 부분에 사용하는 그래픽 에셋을 지정할 수 있다.
+* Direction: 핸들을 드래그할 때 스크롤바의 값이 증가하는 방향이다. Left To Right, Right To Left, Bottom To Top, Top To Bottom 옵션이 있다.
+* Value: 스크롤바의 초기 포지션 값으로, 범위는 0.0 ~ 1.0이다. 스크롤을 하면 이 값이 조절된다.
+* Size: 스크롤바 핸들의 상대적 크기로 범위는 0.0 ~ 1.0이다. 
+* Number Of Steps: 스크롤바가 허용하는 스크롤 포지션을 나타내는 정수 값이다. 이 값이 0이면 제한이 없이 부드럽게 이동이 가능하고 0을 초과할 경우 스크롤바가 존재할 수 있는 칸이 나뉘게 된다.
