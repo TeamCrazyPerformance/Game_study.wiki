@@ -33,12 +33,12 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 
 ## Scrollbar
 ![image](https://user-images.githubusercontent.com/113516890/228739914-9cd19630-b683-40c2-8cce-35c2033bda4c.png)
-마우스 휠키를 굴리거나 스크롤바를 사용해서 화면을 이동시킬 수 있다. 상위 계층 Object를 만든 다음 Scroll Rect를 추가하여 스크롤이 되도록 만들 수 있다.
+마우스 휠키를 굴리거나 스크롤바를 사용해서 화면을 이동시킬 수 있다. 상위 계층 Object를 만든 다음 Scroll Rect를 추가한 뒤, 다른 UI를 이 계층에 속하도록 하여 스크롤이 되도록 만들 수 있다.
 
 ### Inspector
 * Interactable: 체크를 하면 스크롤바가 외부 입력(마우스 스크롤, 클릭 후 끌어내리기, 키보드 방향키 등) 상호 작용이 가능하다.
 * Transition: 시각적으로 어떻게 반응하는지 색을 결정한다. 
-* Navigation: 컨트롤 순서를 결정한다. 커서의 위치, 혹은 클릭에 따라 스크롤이 될
+* Navigation: 컨트롤 순서를 결정한다. 어떤 Object에 커서가 있을 때, 혹은 클릭했을 때 어떤 스크롤 바를 조절할지 결정한다. 보통 Automatic을 사용한다.
 * Fill Rect: 컨트롤 배경 영역에 사용하는 그래픽 에셋을 지정할 수 있다.
 * Handle Rect: 컨트롤의 슬라이딩 핸들(움직이는 부분) 부분에 사용하는 그래픽 에셋을 지정할 수 있다.
 * Direction: 핸들을 드래그할 때 스크롤바의 값이 증가하는 방향이다. Left To Right, Right To Left, Bottom To Top, Top To Bottom 옵션이 있다.
