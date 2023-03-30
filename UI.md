@@ -49,7 +49,7 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 ## Scroll View
 일반적으로 스크롤 사각 영역은 마스크와 함께 사용하여 스크롤 가능한 콘텐츠가 보이는 스크롤 뷰를 생성한다.
 
-## Scroll Rect Inspector
+### Scroll Rect Inspector
 * Content: 스크롤될 UI 요소의 트랜스폼을 선택할 수 있다.
 
 * Horizontal: 수평 스크롤링을 활성화한다.
