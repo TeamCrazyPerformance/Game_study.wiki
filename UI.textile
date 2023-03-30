@@ -29,6 +29,7 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 
 ## Slider
 ![image](https://user-images.githubusercontent.com/113516890/227697551-311f07a6-455c-4961-ae33-91b5699f095d.png)
+
 슬라이더는 값에 따라 길이가 변하는 특성을 가지 Object로 볼륨, 등 수치로 된 값을 조절하거나 HP, 경험치 등을 표시하는데 유용하게 사용할 수 있다.
 
 ## Scrollbar
@@ -51,7 +52,6 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 
 ### Scroll Rect Inspector
 * Content: 스크롤될 UI 요소의 트랜스폼을 선택할 수 있다.
-
 * Horizontal: 수평 스크롤링을 활성화한다.
 * Vertical: 수직 스크롤링을 활성화한다.
 * Movement Type: Unrestricted, Elastic이나 Clamped 옵션을 사용하면 콘텐츠가 스크롤 사각 영역 범위 내에서 머물게 됩니다. Elastic 모드를 사용하면 콘텐츠가 스크롤 사각 영역 가장자리에 닿으면 튕긴다.(오버스크롤 효과)
@@ -63,11 +63,11 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Horizontal/Vertical Scrollbar: Horizontal/Vertical를 체크한 경우 수평 스크롤바를 선택한다.
 * Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정한다.
 * Spacing: 스크롤바와 뷰포트 간 공간을 조절하는 수치다.
-
 * On Value Changed: 스크롤 정도에 따라 호출할 UnityEvent 형식 스크립트를 지정 가능하다.
 
 ## Dropdown
 ![image](https://user-images.githubusercontent.com/113516890/228748647-7b221944-11c4-4e30-8fb7-3daa82b68256.png)
+
 화면에 다 담을 수없어서 평상시에는 숨겨뒀다가 누르면 목록이 쫙 나와서 선택할 수 있게 해주는 UI다. 드롭다운 내용(Template)에 대해 스크롤이 가능하도록 기본적으로 Scroll Rect가 추가되어있어 이에 관한 건 위의 Scrollbar의 내용과 동일하다.
 
 ### Inspector
@@ -79,6 +79,44 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Caption Image: 현재 선택된 옵션의 이미지를 보여줄 Image 컴포넌트다.
 * Item Text: 항목 텍스트를 보여줄 Text 컴포넌트다.
 * Item Image: 항목 이미지를 유지하는 Image 컴포넌트다.
-* Value: 현재 선택된 옵션의 식별 번호다. 0은 첫 번째 옵션이고, 1은 두 번째, 이런 식...
+* Value: 현재 선택된 옵션의 식별 번호다. 0은 첫 번째 옵션이고 1은 두 번째 이런 식...
 * Options: 사용 가능한 옵션의 리스트다. 각 옵션별로 텍스트 문자열과 이미지를 지정할 수 있다.
 * On Value Changed: Value에 변화가 있을 때 호출할 UnityEvent 형식 스크립트를 지정 가능하다.
+
+## Input Field
+입력 필드(Input Field) 를 통해 텍스트 박스 안의 텍스트를 수정할 수 있다. 다른 상호작용하는 컨트롤과 비슷하게, 그 자체로는 시각적 UI 요소가 아니므로 한 개 이상의 시각적 UI 요소와 결합해야만 그 결과를 확인할 수 있다.
+
+![image](https://user-images.githubusercontent.com/113516890/228801904-e230eb30-363d-461a-82b7-93654512879e.png)
+
+빈 입력 필드
+
+![image](https://user-images.githubusercontent.com/113516890/228801924-319d5d06-3069-4f53-85cf-3332b4bf7270.png)
+
+텍스트가 입력된 입력 필드
+
+### Inspector
+* Interactable: 입력 필드에 텍스트를 입력할 수 있는지 체크하거나 비활성화한다.
+* Transition: 일반, 강조, 눌렸을 때, 혹은 비활성화 됐을 때 텍스트 필드의 색과 그래픽을 설정한할 수다.
+* Navigation: 컨트롤 순서를 결정한다. 이 입력 필드를 눌렀을 때 어떤 다른 UI가 활성화 될지 선택할 수 있다. 보통 자동으로 둔다.
+* TextComponent: 입력할 텍스트의 에셋을 설정할 수 있다.
+* Text: 시작 값으로, 수정 이전 필드에 있는 초기 텍스트를 의미한다.
+* Character Limit: 입력 필드에 들어갈 수 있는 최대 문자 수를 지정할 수 있다.
+* Content Type: 유저가 이 입력 필드에 어떤 텍스트를 입력할 수 있는지 정할 수 있다.
+ * Standard: 어떤 글자든 입력이 가능하다.
+ * Autocorrected: 유저가 입력할 때 오타를 교정하거나 모르는 단어가 나오면 대체 단어를 제안해준다.
+ * Integer Number: 하나의 정수만 입력할 수 있다.
+ * Decimal Number: 하나의 실수만 입력할 수 있다.
+ * Alphanumeric: 글자와 숫자를 입력할 수 있고, 기호는 입력할 수 없다.
+ * Name: 영어로 글자를 입력할 경우 첫 문자를 대문자로 변환한다. 다만 유저가 지우고 강제로 소문자로 쓸 수 있게 허용한다.
+ * Email Address: 글자, 숫자와 반드시 한 개의 기호를 사용하여 입력할 수 있다. 
+ * Password: 입력한 글자를 별 표시로 가린다.
+ * Pin: Password와 같으나 숫자만 입력할 수 있다.
+ * Custom: 위의 옵션 외에 다양한 제한을 추가하여 조건을 만들 수 있다.
+* Line Type: 몇 줄을 입력할 수 있는지 제한할 수 있다.
+ * Single Line: 한 줄만 쓸 수 있다.
+ * Multi Line Submit: 여러 줄 쓸 수 있지만 엔터키를 누르면 제출된다.
+ * Multi Line Newline: 엔터를 눌러 여러 줄을 쓸 수 있다.
+* Placeholder: Input Field 가 비어있음을 알리는 선택적으로 사용할 수 있는 ‘빈’ Graphic이다. Input Field 가 선택된 경우, 즉 포커스가 있는 경우에도 이 ‘빈’ 그래픽은 계속해서 표시된다. “텍스트를 입력해야 합니다” 등의 예가 있다.
+* Caret Blink Rate: 텍스트 입력 준비를 표시하는 커서가 얼마나 자주 깜빡이는지 조절한다.
+* Selection Color 	텍스트 선택 부분의 배경 컬러입니다.
+Hide Mobile Input (iOS only) 	Hides the native input field attached to the onscreen keyboard on mobile devices. Note that this only works on iOS devices.
