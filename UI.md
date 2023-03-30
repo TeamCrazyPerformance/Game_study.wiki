@@ -63,6 +63,8 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Horizontal/Vertical Scrollbar: Horizontal/Vertical를 체크한 경우 수평 스크롤바를 선택한다.
 * Visibility: 스크롤바를 사용하지 않는 경우 자동으로 숨길지, 선택적으로 뷰포트도 확장할지 결정한다.
 * Spacing: 스크롤바와 뷰포트 간 공간을 조절하는 수치다.
+
+### 이벤트
 * On Value Changed: 스크롤 정도에 따라 호출할 UnityEvent 형식 스크립트를 지정 가능하다.
 
 ## Dropdown
@@ -81,6 +83,8 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Item Image: 항목 이미지를 유지하는 Image 컴포넌트다.
 * Value: 현재 선택된 옵션의 식별 번호다. 0은 첫 번째 옵션이고 1은 두 번째 이런 식...
 * Options: 사용 가능한 옵션의 리스트다. 각 옵션별로 텍스트 문자열과 이미지를 지정할 수 있다.
+
+### 이벤트
 * On Value Changed: Value에 변화가 있을 때 호출할 UnityEvent 형식 스크립트를 지정 가능하다.
 
 ## Input Field
@@ -102,21 +106,25 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 * Text: 시작 값으로, 수정 이전 필드에 있는 초기 텍스트를 의미한다.
 * Character Limit: 입력 필드에 들어갈 수 있는 최대 문자 수를 지정할 수 있다.
 * Content Type: 유저가 이 입력 필드에 어떤 텍스트를 입력할 수 있는지 정할 수 있다.
- * Standard: 어떤 글자든 입력이 가능하다.
- * Autocorrected: 유저가 입력할 때 오타를 교정하거나 모르는 단어가 나오면 대체 단어를 제안해준다.
- * Integer Number: 하나의 정수만 입력할 수 있다.
- * Decimal Number: 하나의 실수만 입력할 수 있다.
- * Alphanumeric: 글자와 숫자를 입력할 수 있고, 기호는 입력할 수 없다.
- * Name: 영어로 글자를 입력할 경우 첫 문자를 대문자로 변환한다. 다만 유저가 지우고 강제로 소문자로 쓸 수 있게 허용한다.
- * Email Address: 글자, 숫자와 반드시 한 개의 기호를 사용하여 입력할 수 있다. 
- * Password: 입력한 글자를 별 표시로 가린다.
- * Pin: Password와 같으나 숫자만 입력할 수 있다.
- * Custom: 위의 옵션 외에 다양한 제한을 추가하여 조건을 만들 수 있다.
+  * Standard: 어떤 글자든 입력이 가능하다.
+  * Autocorrected: 유저가 입력할 때 오타를 교정하거나 모르는 단어가 나오면 대체 단어를 제안해준다.
+  * Integer Number: 하나의 정수만 입력할 수 있다.
+  * Decimal Number: 하나의 실수만 입력할 수 있다.
+  * Alphanumeric: 글자와 숫자를 입력할 수 있고, 기호는 입력할 수 없다.
+  * Name: 영어로 글자를 입력할 경우 첫 문자를 대문자로 변환한다. 다만 유저가 지우고 강제로 소문자로 쓸 수 있게 허용한다.
+  * Email Address: 글자, 숫자와 반드시 한 개의 기호를 사용하여 입력할 수 있다. 
+  * Password: 입력한 글자를 별 표시로 가린다.
+  * Pin: Password와 같으나 숫자만 입력할 수 있다.
+  * Custom: 위의 옵션 외에 다양한 제한을 추가하여 조건을 만들 수 있다.
 * Line Type: 몇 줄을 입력할 수 있는지 제한할 수 있다.
- * Single Line: 한 줄만 쓸 수 있다.
- * Multi Line Submit: 여러 줄 쓸 수 있지만 엔터키를 누르면 제출된다.
- * Multi Line Newline: 엔터를 눌러 여러 줄을 쓸 수 있다.
+  * Single Line: 한 줄만 쓸 수 있다.
+  * Multi Line Submit: 여러 줄 쓸 수 있지만 엔터키를 누르면 제출된다.
+  * Multi Line Newline: 엔터를 눌러 여러 줄을 쓸 수 있다.
 * Placeholder: Input Field 가 비어있음을 알리는 선택적으로 사용할 수 있는 ‘빈’ Graphic이다. Input Field 가 선택된 경우, 즉 포커스가 있는 경우에도 이 ‘빈’ 그래픽은 계속해서 표시된다. “텍스트를 입력해야 합니다” 등의 예가 있다.
 * Caret Blink Rate: 텍스트 입력 준비를 표시하는 커서가 얼마나 자주 깜빡이는지 조절한다.
-* Selection Color 	텍스트 선택 부분의 배경 컬러입니다.
-Hide Mobile Input (iOS only) 	Hides the native input field attached to the onscreen keyboard on mobile devices. Note that this only works on iOS devices.
+* Selection Color: 텍스트 선택 부분의 배경 컬러다.
+* Hide Mobile Input (iOS only): Hides the native input field attached to the onscreen keyboard on mobile devices. Note that this only works on iOS devices.
+
+### 이벤트
+* On Value Change: 입력 필드의 텍스트 콘텐츠가 변경된 경우 호출되는 이벤트다. 현재 텍스트 콘텐츠를 string type의 dynamic parameter로 스크립트에 넘길 수 있다.
+* End Edit: 사용자가 '제출'하거나 입력 필드 포커스가 제거되도록 다른 곳을 클릭하여 사용자가 텍스트 콘텐츠 수정을 마친 경우 호출되는 이벤트다. 현재 텍스트 콘텐츠를 string type의 dynamic parameter로 스크립트에 넘길 수 있다.
