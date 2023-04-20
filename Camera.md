@@ -11,4 +11,7 @@
   * Depth only: 투명
   * Don't clear: 이전 프레임을 지우지 않음 (잔상이 남음)
 * Background: 카메라 안의 모든 요소를 그렸고, Skybox도 다 그려서 더 이상 그릴 오브젝트가 없을 경우 여백에 적용될 색상. Skybox를 사용할 경우 Skybox의 색에 맞게 사용하는 것이 좋다.
-
+* Projection: 원근감을 설정한다. Perspective는 원근감을 표현하여 3차원처럼 느끼게 해주고, Orthographic은 원근감이 없어 2차원 공간처럼 만들어 준다.
+* Size: Orthographic
+* FOV(Field of View) Axis: 시야각의 축을 선택할 수 있다. 수평 시야각과 수직 시야각 둘중 하나의 시야각을 조절할 수 있다. 
+* FOV(Field of View): 시야각을 조절한다. 위에서 선택한 시야각을 조절한다.
