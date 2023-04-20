@@ -17,8 +17,13 @@ png, jpg 등 우리가 흔히 알고 있는 이미지로 스프라이트를 담�
 위와 같이 표시는 이미지로 표시되지만, 안에 담고 있는 내용은 스프라이트가 아닌 Texture를 담고 있어서 변환 과정이 따로 필요 없다.
 따라서 웹에서 이미지를 받아오는 스크립트를 사용하더라도 바로 Raw Image 텍스처에 넣어 표시할 수 있다.
 
-## Button 
+## Button
+버튼은 클릭하면 특정 스크립트를 실행하거니, 
 ### Inspector
+* Interactable: 체크를 하면 버튼을 누를 수 있는 상태가 된다. 해제하면 버튼은 반투명 상태가 되고 비활성화되어 누를 수 없다.
+* Transition: 버튼이 시각적으로 어떻게 변하는지 정할 수 있는 Property다.
+* Navigation: 컨트롤 순서를 결정하는 Property다.
+* OnClick(): 버튼을 클릭하면 실행되는 스크립트의 특정 함수를 지정할 수 있다.
 
 ## Toggle 
 ![image](https://user-images.githubusercontent.com/113516890/227696662-8e3757c0-6eff-4856-926c-189a69c94113.png)
