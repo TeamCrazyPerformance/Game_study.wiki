@@ -53,6 +53,88 @@ public GameObject GetPooledObject() // object를 pool에서 꺼내오는 함수
 <code>
 ObjectPool<GameObject> objectPool = new ObjectPool<GameObject>(CreateObject,
                 OnGetFromPool, OnReleaseToPool, OnDestroyPooledObject,
-                collectionCheck, defaultCapacity, maxSize); // 오브젝트 생성, 초기화, 활성화, 제거, 예외처리, 기본크기, 최대크기 지정
+                collectionCheck, defaultCapacity, maxSize); 
+// 오브젝트 생성, 초기화, 활성화, 제거, 예외처리, 기본크기, 최대크기 지정
 </code>
 </pre>
+
+## GameManager
+- 게임의 점수, 승패 조건 등 게임의 전반적인 흐름을 담당합니다.
+- Unity에서 "GameManager" 라는 스크립트를 만들면 자동으로 톱니바퀴 모양으로 변하게 됩니다.
+![image](https://user-images.githubusercontent.com/62633602/234800043-fea00bd7-e13c-44c5-9491-dcfb9ef079b7.png)
+
+### GameManager 예
+![image](https://user-images.githubusercontent.com/62633602/234802419-cf62e7e5-ce89-40dc-9d18-87b87cedf4e4.png)
+
+<pre>
+<code>
+/* GameManager를 활용한 손전등 배터리 UI 구현 */
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class GameManager : MonoBehaviour
+{
+    /* 배터리 부분 변수 */
+    public static bool onoff; // true : 켜짐 / false : 꺼짐
+    public GameObject Target; // 손전등 불빛 오브젝트
+    public static bool click; // ?
+    private Image battery;
+    public Sprite[] sprites;
+    public int MaxTime = 120;
+    public static float time = 0;
+
+    void Start()
+    {
+        SetBattery();
+        UpdateBattery();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    void SetBattery() 
+    {
+        time = MaxTime;
+        battery = GetComponent<Image>();
+        onoff = false;
+        Target.SetActive(false);
+    }
+
+    void UpdateBattery()
+    {
+        /* 배터리 비율에 따른 UI 변경 */
+        if (time >= MaxTime * 0.8)
+            battery.sprite = sprites[0];
+        else if (time >= MaxTime * 0.6)
+            battery.sprite = sprites[1];
+        else if (time >= MaxTime * 0.4)
+            battery.sprite = sprites[2];
+        else if (time >= MaxTime * 0.2)
+            battery.sprite = sprites[3];
+        else if (time > 0)
+            battery.sprite = sprites[4];
+        else
+            battery.sprite = sprites[5];
+
+         /* 손전등 배터리 소모 */
+        if (onoff && time > 0)
+            time -= Time.deltaTime;
+        else if (time < 0) // 배터리 없으면 꺼지도록
+        {
+            time = 0;
+        }
+        if (Input.GetKeyDown(KeyCode.F) || click) // 손전등 on/off 변경 확인
+        {
+            onoff = !onoff;
+            Target.SetActive(onoff);
+            click = false;
+        }
+}
+</code>
+</pre>
+
