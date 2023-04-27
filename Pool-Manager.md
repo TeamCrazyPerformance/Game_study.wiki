@@ -6,3 +6,53 @@
 ## Pool Manager
 - 처음 시작시 일정량의 Object를 생성하여 Pool에 저장합니다.
 - Object를 필요할 때마다 활성화해 pool에서 꺼내고 사용이 끝난 뒤엔 비활성화해 다시 pool에 저장하는 방식입니다.
+### List를 사용한 object pool 구현
+<pre>
+<code>
+/* Unity - Introduction to Object Pooling */
+public static ObjectPool SharedInstance;
+public List<GameObject> pooledObjects;
+public GameObject objectToPool;
+public int amountToPool;
+
+void Awake()
+{
+    SharedInstance = this;
+}
+
+void Start() 
+{
+    pooledObjects = new List<GameObject>(); // pool 생성
+    GameObject tmp; 
+    for(int i = 0; i < amountToPool; i++) // amountToPool만큼 object 생성
+    {
+        tmp = Instantiate(objectToPool);
+        tmp.SetActive(false);
+        pooledObjects.Add(tmp);
+    }
+}
+
+public GameObject GetPooledObject() // object를 pool에서 꺼내오는 함수
+{
+    for(int i = 0; i < amountToPool; i++) // List 앞부분부터 차례대로 검색
+    {
+        if(!pooledObjects[i].activeInHierarchy) // 맨 앞에 있는 오브젝트부터 반환
+        {
+            return pooledObjects[i];
+        }
+    }
+    return null;
+}
+/* 설명에선 pool에 다시 넣을 땐 SetActive(false); 를 통해 deactive 한다고 쓰여있음 */
+/* List를 검색해서 꺼내오는 방식보단 Stack을 이용한 구현방식이 더 효율적일 듯? */
+</code>
+</pre>
+
+- Unity에서도 2021년 이후 자체적으로 Object Pooling을 지원해주고 있습니다.
+<pre>
+<code>
+ObjectPool<GameObject> objectPool = new ObjectPool<GameObject>(CreateObject,
+                OnGetFromPool, OnReleaseToPool, OnDestroyPooledObject,
+                collectionCheck, defaultCapacity, maxSize); // 오브젝트 생성, 초기화, 활성화, 제거, 예외처리, 기본크기, 최대크기 지정
+</code>
+</pre>
