@@ -63,7 +63,7 @@ ObjectPool<GameObject> objectPool = new ObjectPool<GameObject>(CreateObject,
 - Unity에서 "GameManager" 라는 스크립트를 만들면 자동으로 톱니바퀴 모양으로 변하게 됩니다.
 ![image](https://user-images.githubusercontent.com/62633602/234800043-fea00bd7-e13c-44c5-9491-dcfb9ef079b7.png)
 
-### GameManager 예
+### 예시
 ![image](https://user-images.githubusercontent.com/62633602/234802419-cf62e7e5-ce89-40dc-9d18-87b87cedf4e4.png)
 
 <pre>
