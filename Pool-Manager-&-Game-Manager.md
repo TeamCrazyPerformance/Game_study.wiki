@@ -61,10 +61,17 @@ ObjectPool<GameObject> objectPool = new ObjectPool<GameObject>(CreateObject,
 ## GameManager
 - 게임의 점수, 승패 조건 등 게임의 전반적인 흐름을 담당합니다.
 - Unity에서 "GameManager" 라는 스크립트를 만들면 자동으로 톱니바퀴 모양으로 변하게 됩니다.
+
 ![image](https://user-images.githubusercontent.com/62633602/234800043-fea00bd7-e13c-44c5-9491-dcfb9ef079b7.png)
 
 ### 예시
+- 고등학교 때 만들었던 게임을 Game Manager로 정리해보았습니다.
+- 게임의 UI나 전반적인 기능을 많은 스크립트로 작성했는데, 이를 Game Manager로 한 번에 표현할 수 있습니다.
+
 ![image](https://user-images.githubusercontent.com/62633602/234802419-cf62e7e5-ce89-40dc-9d18-87b87cedf4e4.png)
+
+![image](https://user-images.githubusercontent.com/62633602/234808467-031db574-b273-4f62-9c22-a94b8e0e8506.png)
+
 
 <pre>
 <code>
