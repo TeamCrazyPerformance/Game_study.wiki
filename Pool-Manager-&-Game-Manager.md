@@ -138,3 +138,4 @@ public class GameManager : MonoBehaviour
 </code>
 </pre>
 
+## 23 김정완
