@@ -1,4 +1,4 @@
-# Inspector
+## Inspector
 ![image](https://user-images.githubusercontent.com/113516890/233331860-9c1fc421-ae13-4bda-b7ee-b4e6f481e4d9.png)
 * Clear Flags: clear Flags : 여백을 어떻게 처리할건지 결정한다. 여백은 아무런 오브젝트가 없을 때의 공간을 의미한다.
   * Skybox: 따로 지정한 게임 맵 영역 외부의 화면
