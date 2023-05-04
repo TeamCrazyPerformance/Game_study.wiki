@@ -8,3 +8,5 @@
 - [7. 게임 기획 및 만들기.pptx](https://github.com/TeamCrazyPerformance/Game_study/files/11099129/7.pptx)
 ***
 - [실습 자료.zip](https://github.com/TeamCrazyPerformance/Game_study/files/11099159/default.zip)
+
+- [원본 드라이브](https://drive.google.com/drive/folders/1MZcDISYnPKtm0xP8QXbAcni-O9TsUVSz)
