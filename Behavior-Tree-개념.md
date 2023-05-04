@@ -1,7 +1,8 @@
 Reference:
-[Behavior Tree를 알아봅시다 (linecorp.com)](https://engineering.linecorp.com/ko/blog/behavior-tree)
-[How to create a simple behaviour tree in Unity/C# | by Mina Pêcheux | Geek Culture | Medium](https://medium.com/geekculture/how-to-create-a-simple-behaviour-tree-in-unity-c-3964c84c060e)
-[Behavior tree (artificial intelligence, robotics and control) - Wikipedia](https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control))
+- [Behavior Tree를 알아봅시다 (linecorp.com)](https://engineering.linecorp.com/ko/blog/behavior-tree)
+- [How to create a simple behaviour tree in Unity/C# | by Mina Pêcheux | Geek Culture | Medium](https://medium.com/geekculture/how-to-create-a-simple-behaviour-tree-in-unity-c-3964c84c060e)
+- [Behavior tree (artificial intelligence, robotics and control) - Wikipedia](https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control))
+- [How to create a simple behaviour tree in Unity/C# - Code](https://github.com/MinaPecheux/UnityTutorials-BehaviourTrees/tree/master/Assets/Scripts)
 + ChatGPT
 
 # 왜 쓰는가?
@@ -77,3 +78,5 @@ Reference:
 # Example
 ![image](https://user-images.githubusercontent.com/91198933/234841947-2077a565-e842-420a-b56b-9ce32f5afacc.png)
 ![image](https://user-images.githubusercontent.com/91198933/234842003-37ca006c-23a1-4a44-b678-8f5b8d56cb97.png)
+
+# 20김다은
