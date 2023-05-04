@@ -4,3 +4,6 @@
 - [프로젝트를 위한  Github&Git](https://github.com/TeamCrazyPerformance/Game_study/wiki/Github&Git--Setting-for-Unity-Project)
 - [Input System](https://github.com/TeamCrazyPerformance/Game_study/wiki/Input-System)
 - [Behavior-Tree](https://github.com/TeamCrazyPerformance/Game_study/wiki/Behavior-Tree-%EA%B0%9C%EB%85%90)
+- [UI](https://github.com/TeamCrazyPerformance/Game_study/wiki/UI)
+- [Inspector](https://github.com/TeamCrazyPerformance/Game_study/wiki/Inspector)
+- [Camera](https://github.com/TeamCrazyPerformance/Game_study/wiki/Camera)
