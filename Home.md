@@ -15,7 +15,7 @@ TCP 게임 스터디 문서입니다.
 * [이상욱](https://github.com/az0t0)
 
 ***
-## 참고
+## 참고(https://github.com/TeamCrazyPerformance/Game_study/wiki#%EC%B0%B8%EA%B3%A0)
 ### [깃 마크 다운](https://github.com/jinkyukim-me/markdown_ko)
 ### [Unity 공식 문서](https://docs.unity3d.com/kr/2021.1/Manual/ManualVersions.html)
 ### [게임 인문학](https://github.com/TeamCrazyPerformance/Game_study/wiki/%EA%B2%8C%EC%9E%84-%EC%9D%B8%EB%AC%B8%ED%95%99)
