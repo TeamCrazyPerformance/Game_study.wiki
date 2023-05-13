@@ -75,7 +75,7 @@ ObjectPool<GameObject> objectPool = new ObjectPool<GameObject>(CreateObject,
 
 <pre>
 <code>
-/* GameManager를 활용한 손전등 배터리 UI 구현 */
+/* GameManager를 활용한 배터리 및 폭죽 UI 구현 */
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -92,22 +92,26 @@ public class GameManager : MonoBehaviour
     public int MaxTime = 120;
     public static float time = 0;
 
+    /* 폭죽 UI 변수 */
+    int fireworkCount;
+    public GameObject[] Fireworks = new GameObject[3];
+
     void Start()
     {
         SetBattery();
-        UpdateBattery();
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        UpdateBattery();
+        UpdateFirework();
     }
 
-    void SetBattery() 
+    void SetBattery()
     {
         time = MaxTime;
-        battery = GetComponent<Image>();
+        battery = GetComponent();
         onoff = false;
         Target.SetActive(false);
     }
@@ -128,7 +132,7 @@ public class GameManager : MonoBehaviour
         else
             battery.sprite = sprites[5];
 
-         /* 손전등 배터리 소모 */
+        /* 손전등 배터리 소모 */
         if (onoff && time > 0)
             time -= Time.deltaTime;
         else if (time < 0) // 배터리 없으면 꺼지도록
@@ -141,6 +145,34 @@ public class GameManager : MonoBehaviour
             Target.SetActive(onoff);
             click = false;
         }
+    }
+
+    void UpdateFirework()
+    {
+        fireworkCount = Player.firework_Count;
+
+        if (fireworkCount > 0)
+        {
+
+            Fireworks[0].gameObject.SetActive(true);
+            Fireworks[1].gameObject.SetActive(false);
+
+            if (fireworkCount > 1)
+            {
+                Fireworks[1].gameObject.SetActive(true);
+                Fireworks[2].gameObject.SetActive(false);
+            }
+
+            if (fireworkCount > 2)
+                Fireworks[2].gameObject.SetActive(true);
+        }
+        else
+        {
+            Fireworks[0].gameObject.SetActive(false);
+            Fireworks[1].gameObject.SetActive(false);
+            Fireworks[2].gameObject.SetActive(false);
+        }
+    }
 }
 </code>
 </pre>
