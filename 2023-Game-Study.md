@@ -7,3 +7,4 @@
 - [UI](https://github.com/TeamCrazyPerformance/Game_study/wiki/UI)
 - [Inspector](https://github.com/TeamCrazyPerformance/Game_study/wiki/Inspector)
 - [Camera](https://github.com/TeamCrazyPerformance/Game_study/wiki/Camera)
+- [PoolManage r&GameManager](https://github.com/TeamCrazyPerformance/Game_study/wiki/Pool-Manager-&-Game-Manager)
