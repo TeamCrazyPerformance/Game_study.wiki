@@ -8,3 +8,5 @@
 - [Inspector](https://github.com/TeamCrazyPerformance/Game_study/wiki/Inspector)
 - [Camera](https://github.com/TeamCrazyPerformance/Game_study/wiki/Camera)
 - [PoolManage r&GameManager](https://github.com/TeamCrazyPerformance/Game_study/wiki/Pool-Manager-&-Game-Manager)
+### 예제
+- [루비의 모험](https://learn.unity.com/project/rubiyi-moheom-2d-cogeubjayong?language=ko&courseId=619b370bedbc2a7772eadb1f)
