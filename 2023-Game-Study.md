@@ -9,6 +9,7 @@
 - [Camera](https://github.com/TeamCrazyPerformance/Game_study/wiki/Camera)
 - [PoolManager&GameManager](https://github.com/TeamCrazyPerformance/Game_study/wiki/Pool-Manager-&-Game-Manager)
 - [AR 맛보기](https://github.com/TeamCrazyPerformance/Game_study/wiki/AR-%EB%A7%9B%EB%B3%B4%EA%B8%B0)
+- [이벤트 함수](https://github.com/TeamCrazyPerformance/Game_study/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%A8%EC%88%98)
 
 ### 예제
 - [루비의 모험](https://learn.unity.com/project/rubiyi-moheom-2d-cogeubjayong?language=ko&courseId=619b370bedbc2a7772eadb1f)
