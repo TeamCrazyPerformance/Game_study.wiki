@@ -27,9 +27,8 @@ Default Orientation에서 방향을 결정할 수 있다
 ### Other Settings
 #### Configuration
 ![image](https://github.com/TeamCrazyPerformance/Game_study/assets/113516890/904c15fd-bb60-462a-ab91-8160d2053351)
-Scrpiting Backend는 스크립트를 컴파일하는데 사용하는 알고리즘이다. ScvMono보다 IL2CPP가 성능과 보안 측면에서 우위이므로 해당 옵션을 선택한다.
 
-그리고 64비트 프로세서도 지원하도록 Target Architectures에 ARM64를 선택한다.
+Scrpiting Backend는 스크립트를 컴파일하는데 사용하는 알고리즘이다. ScvMono보다 IL2CPP가 성능과 보안 측면에서 우위이므로 해당 옵션을 선택한다. 그리고 게임이 64비트 프로세서도 지원하도록 Target Architectures에 ARM64를 선택한다.
 
 ## 빌드 
 먼저 앱을 테스트할 안드로이드 스마트폰에서 개발자 옵션을 활성화 해야한다. 삼성 갤럭시 기준으로, `설정 > 휴대전화 정보 > 소프트웨어 정보`에 들어가 빌드 번호를 연타하면 개발자 옵션이 활성화 된다.
