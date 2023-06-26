@@ -1,4 +1,4 @@
-[[3 Ways Of Doing Inter-Script Communication In Unity/C# | by Mina Pêcheux | CodeX | Medium](https://medium.com/codex/3-ways-of-doing-inter-script-communication-in-unity-c-9b08a763cae6)](https://medium.com/codex/3-ways-of-doing-inter-script-communication-in-unity-c-9b08a763cae6)
+[3 Ways Of Doing Inter-Script Communication In Unity/C# | by Mina Pêcheux | CodeX | Medium](https://medium.com/codex/3-ways-of-doing-inter-script-communication-in-unity-c-9b08a763cae6)
 
 # Script간 Communication: GetComponent vs UnityEvent
 
