@@ -15,6 +15,7 @@
 - [Android 빌드 설정](https://github.com/TeamCrazyPerformance/Game_study/wiki/Android-%EB%B9%8C%EB%93%9C-%EC%84%A4%EC%A0%95)
 - [3 Ways of Doing InterScript Communication In Unity](https://github.com/TeamCrazyPerformance/Game_study/wiki/3-Ways-Of-Doing-Inter-Script-Communication-In-Unity-C%23)
 - [C# coding Conventions](https://github.com/TeamCrazyPerformance/Game_study/wiki/C%23-coding-Conventions)
+- [C# 전처리기 지시문](https://github.com/TeamCrazyPerformance/Game_study/wiki/C%23-%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0-%EC%A7%80%EC%8B%9C%EB%AC%B8)
 
 ### 예제
 - [루비의 모험](https://learn.unity.com/project/rubiyi-moheom-2d-cogeubjayong?language=ko&courseId=619b370bedbc2a7772eadb1f)
