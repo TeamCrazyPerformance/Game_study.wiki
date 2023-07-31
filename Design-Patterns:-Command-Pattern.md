@@ -9,12 +9,11 @@ Command Pattern
 
 Configuring Input
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5e11f5d1-d90b-4fa4-bea4-c443d52dc092/Untitled.png)
+![image](https://github.com/TeamCrazyPerformance/Game_study/assets/91198933/3c63f50c-3e4b-4c19-951f-d09548c5d93b)
 
 - It is hard wired - but many games let user configure it — to do it, wee need to turn those direct calls (jump fireGun …) into something that we can swap out - so we need an object that we can use to represent a game action → command pattern
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d78e8f8-0d8d-4869-9045-a47cf6d006b3/Untitled.png)
-    
+![image](https://github.com/TeamCrazyPerformance/Game_study/assets/91198933/2f3a421b-6b37-4cfa-81a0-572b2b125c53)    
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/10c7e11d-bbd1-4a2b-aa0d-a3243e9491dc/Untitled.png)
 
