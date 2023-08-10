@@ -16,6 +16,7 @@
 - [3 Ways of Doing InterScript Communication In Unity](https://github.com/TeamCrazyPerformance/Game_study/wiki/3-Ways-Of-Doing-Inter-Script-Communication-In-Unity-C%23)
 - [C# coding Conventions](https://github.com/TeamCrazyPerformance/Game_study/wiki/C%23-coding-Conventions)
 - [C# 전처리기 지시문](https://github.com/TeamCrazyPerformance/Game_study/wiki/C%23-%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0-%EC%A7%80%EC%8B%9C%EB%AC%B8)
+- [콜라이더와 리지드바디](https://github.com/TeamCrazyPerformance/Game_study/wiki/%EB%A6%AC%EC%A7%80%EB%93%9C%EB%B0%94%EB%94%94%EC%99%80-%EC%BD%9C%EB%9D%BC%EC%9D%B4%EB%8D%94)
 
 ### 예제
 - [루비의 모험](https://learn.unity.com/project/rubiyi-moheom-2d-cogeubjayong?language=ko&courseId=619b370bedbc2a7772eadb1f)
