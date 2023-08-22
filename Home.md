@@ -21,3 +21,4 @@ TCP 게임 스터디 문서입니다.
 ### [Unity 공식 문서](https://docs.unity3d.com/kr/2021.1/Manual/ManualVersions.html)
 ### [유니티 학습 길잡이](https://learn.unity.com/)
 ### [깃 마크 다운](https://github.com/jinkyukim-me/markdown_ko)
+### [Game Programming Patterns](https://gameprogrammingpatterns.com/)
