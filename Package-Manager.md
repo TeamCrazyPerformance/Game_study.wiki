@@ -10,17 +10,17 @@ Unity의 Package Manager는 Unity 프로젝트에서 사용할 수 있는 코드
 # 사용 방법
 Unity 에디터의 상단 메뉴에서 'Window' > 'Package Manager'를 선택하여 Package Manager 창을 연다. 창의 왼쪽 상단에서 'Packages' 드롭다운을 통해 다양한 소스(예: 'In Project', 'Unity Registry', 'My Assets' 등)에서 패키지를 검색할 수 있다. 원하는 패키지를 선택한 후 'Install', 'Update' 또는 'Remove' 버튼을 사용하여 패키지를 관리할 수 있다.
 
-혹은 + 버튼을 눌러 `package.json`나 `.tar.gz`, `.tgz` 파일을 찾아 패키지를 직접 추가하거나, 
+혹은 + 버튼을 눌러 `package.json`나 `.tar.gz`, `.tgz` 파일을 찾아 패키지를 직접 추가하거나, 패키지 이름을 직접 입력하거나, git 저장소에서 바로 pull 받아올 수 있다.
 
 # 유니티 패키지 만들기
-* 프로젝트의 구조 정리: 패키지에 포함될 모든 Property나 Assets을 특정 폴더에 구성합니다. 이 폴더는 나중에 패키지로 내보내기 위한 핵심 폴더가 된다.
+* 프로젝트의 구조 정리: 패키지에 포함될 모든 Property나 Assets을 특정 폴더에 구성한다. 이 폴더는 나중에 패키지로 내보내기 위한 핵심 폴더가 된다.
 * 패키지 메타데이터 생성: 패키지를 정의하는 package.json 파일을 생성한다. 이 파일은 아래와 같이 패키지의 이름, 버전, 의존성 및 기타 메타데이터 정보를 포함해야한다.
 
 ```json
 {
   "name": "com.your.packagename",
   "version": "1.0.0",
-  "displayName": "패키지 이름",
+  "displayName": "표시할 패키지 이름",
   "description": "패키지 설명",
   "unity": "2022.3",
   "dependencies": {
